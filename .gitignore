@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# VSCode / PyCharm
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Images / generated outputs
+image.jpeg
+docs/*.png
