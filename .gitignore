@@ -21,3 +21,6 @@ venv/
 # Images / generated outputs
 image.jpeg
 docs/*.png
+
+# Inside .gitignore
+.streamlit/secrets.toml
