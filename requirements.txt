@@ -1,0 +1,5 @@
+streamlit>=1.36.0
+crewai>=0.30.11
+requests>=2.31.0
+pillow>=10.0.0
+pytesseract>=0.3.10
